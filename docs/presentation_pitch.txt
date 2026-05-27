@@ -1,0 +1,85 @@
+# ПРЕЗЕНТАЦИЯ ПРОЕКТА: AI Language Trainer (5 МИНУТ)
+
+--- ВЕРСИЯ НА РУССКОМ ЯЗЫКЕ ---
+
+## Слайд 1: Титульный
+**На экране:** Логотип "AI Language Trainer". Красивый сгенерированный фон (кафе или офис).
+**Текст спикера:** 
+Доброе утро! Мы представляем проект AI Language Trainer. Это умный тренажер английского языка на базе искусственного интеллекта. Наша главная цель — помочь людям преодолеть языковой барьер и перестать бояться говорить по-английски в реальных жизненных ситуациях.
+
+## Слайд 2: Основная идея и Целевая аудитория
+**На экране:** Текст: "Идея: Обучение через погружение", "Аудитория: Студенты, путешественники, ИТ-специалисты". Иконки микрофона и диалога.
+**Текст спикера:** 
+Суть проекта — обучение через полное погружение в ролевые игры (Role-play). 
+Наша целевая аудитория шире, чем просто новички. Это люди, которым нужен язык для конкретных целей: ИТ-специалисты, готовящиеся к техническому интервью, путешественники, студенты, сдающие IELTS, или эмигранты, которым нужно снять квартиру. Они уже знают базовую грамматику, но им не хватает практики спонтанного общения.
+
+## Слайд 3: Конкуренты и Наша Уникальность
+**На экране:** Логотипы Duolingo, Skyeng, Elsa Speak. Текст: "Наша уникальность: Полная свобода действий, Живой диалог, Отсутствие заготовленных скриптов".
+**Текст спикера:** 
+На рынке много решений: Duolingo отлично учит словам, Elsa Speak ставит произношение, а Skyeng дает классические уроки. 
+В чем наше радикальное отличие? Все эти приложения используют жестко запрограммированные скрипты и заранее записанное аудио. У нас этого нет. В AI Language Trainer вы получаете абсолютную свободу: вы сами задаете любую ситуацию, а ИИ мгновенно под нее подстраивается. Мы предлагаем живой, непредсказуемый диалог с премиальным качеством генерации человеческого голоса.
+
+## Слайд 4: Маркетинг (Модель 4P)
+**На экране:** 4 блока: Product, Price, Place, Promotion.
+**Текст спикера:** 
+Наш бизнес-план по модели 4P:
+1. Product (Продукт): Сейчас это мощная веб-платформа, но в будущем мы планируем выпуск полноценного мобильного приложения для тренировок на ходу.
+2. Place (Место): Доступность из любой точки мира через браузер. Не нужно ничего скачивать или устанавливать.
+3. Price (Цена): Модель Freemium. Мы предоставляем бесплатно ограниченное количество ситуаций или минут общения в день. Для безлимитного доступа пользователю необходимо приобрести платную подписку.
+4. Promotion (Продвижение): Фокус на вирусный маркетинг — смешные и полезные вырезки диалогов с ИИ в TikTok, Reels и YouTube Shorts, а также партнерство с языковыми школами и университетами.
+
+## Слайд 5: Технический паспорт (Tech Passport) и Архитектура
+**На экране:** Схема архитектуры или логотипы: FastAPI, Vanilla JS, NVIDIA, Tailwind.
+**Текст спикера:** 
+Технически наш проект разделен на независимый фронтенд и модульный бэкенд. 
+Бэкенд написан на Python с использованием FastAPI. 
+Интерфейс спроектирован на чистом JavaScript и HTML с CSS, что делает его невероятно легким и быстрым.
+Наше главное преимущество — интеграция с экосистемой NVIDIA. Языковая модель 'Llama 3.3' генерирует ответы и анализирует ошибки, 'Riva' создает высококачественный звук, а 'Flux' визуализирует окружение для максимального погружения.
+
+## Слайд 6: Финал
+**На экране:** Демонстрация экрана чата AI Language Trainer.
+**Текст спикера:** 
+В итоге мы создали быстрый, технологичный и масштабируемый образовательный продукт. Спасибо за внимание! Мы готовы ответить на ваши вопросы.
+
+========================================================================
+
+--- ENGLISH VERSION (SIMPLE & CLEAR) ---
+
+## Slide 1: Title
+**On Screen:** "AI Language Trainer" logo. Beautiful background image.
+**Speaker:** 
+Good morning! We present the AI Language Trainer. It is a smart English language simulator based on Artificial Intelligence. Our main goal is to help people overcome the language barrier and stop being afraid to speak English in real-life situations.
+
+## Slide 2: Core Concept & Target Audience
+**On Screen:** "Concept: Immersive Learning", "Audience: Students, Travelers, IT Professionals".
+**Speaker:** 
+The core idea is learning through immersive role-play. 
+Our target audience is people who need English for specific goals: IT specialists preparing for job interviews, travelers, students taking exams like IELTS, or expats moving to a new country. They already know basic grammar, but they lack spontaneous speaking practice.
+
+## Slide 3: Competitors & Our Uniqueness
+**On Screen:** Logos of Duolingo, Skyeng, Elsa Speak. Text: "Uniqueness: Absolute Freedom, Live Dialogue, No Fixed Scripts".
+**Speaker:** 
+There are many apps on the market: Duolingo teaches words, Elsa Speak improves pronunciation, and Skyeng offers traditional lessons. 
+How are we different? All these apps use hardcoded scripts and pre-recorded audio. We don't. In AI Language Trainer, you have absolute freedom. You create any situation, and the AI adapts to it instantly. We offer a live, unpredictable dialogue with premium, human-like voice generation.
+
+## Slide 4: Marketing (4P Model)
+**On Screen:** 4 blocks: Product, Price, Place, Promotion.
+**Speaker:** 
+Our marketing strategy using the 4P model:
+1. Product: Right now, it is a powerful web platform, but in the future, we plan to release a mobile app for practice on the go.
+2. Place: Accessible anywhere in the world through a web browser. No installation is required.
+3. Price: We use a Freemium model. Users get a limited number of free scenarios or minutes per day. For unlimited practice, they need to buy a premium subscription.
+4. Promotion: Viral marketing using short videos in TikTok, Reels, and YouTube Shorts showing funny and useful AI dialogues, plus partnerships with universities.
+
+## Slide 5: Tech Passport & Architecture
+**On Screen:** Architecture diagram or Logos: FastAPI, Vanilla JS, NVIDIA, Tailwind.
+**Speaker:** 
+Technically, our project has a modular backend and an independent frontend.
+The backend is written in Python using FastAPI.
+The interface is built with pure JavaScript, HTML, and CSS, making it very light and fast.
+Our main advantage is the integration with the NVIDIA ecosystem. The 'Llama 3.3' model generates responses and analyzes errors, 'Riva' creates high-quality audio, and 'Flux' generates background images for total immersion.
+
+## Slide 6: Conclusion
+**On Screen:** AI Language Trainer chat interface.
+**Speaker:** 
+In conclusion, we created a fast, high-tech, and scalable educational product. Thank you for your attention! We are ready to answer your questions.

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Language Trainer - Pitch Deck</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/white.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        .reveal { font-family: 'Inter', sans-serif; color: #0f172a; }
+        .reveal h1, .reveal h2, .reveal h3, .reveal h4 { 
+            font-family: 'Inter', sans-serif; 
+            font-weight: 900; 
+            text-transform: uppercase; 
+            letter-spacing: -0.02em; 
+            color: #0f172a; 
+        }
+        .reveal h1 { font-size: 3.5em; }
+        .highlight { color: #4f46e5; font-weight: 800; }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; text-align: left; margin-top: 30px;}
+        .box { 
+            background: #f8fafc; 
+            padding: 30px; 
+            border-radius: 20px; 
+            border: 1px solid #e2e8f0; 
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
+        }
+        .small-text { font-size: 0.65em !important; line-height: 1.6 !important; color: #334155; }
+        ul { list-style-type: none !important; padding: 0 !important; margin: 0 !important; }
+        li { margin-bottom: 15px !important; display: flex; align-items: flex-start; gap: 10px;}
+        li::before { content: "•"; color: #4f46e5; font-weight: bold; }
+        .sub-text { margin-top: 50px; font-size: 0.5em; color: #94a3b8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.2em; }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Slide 1: Title -->
+            <section>
+                <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 12 2.1 12"/><path d="M12 12 21.9 12"/><path d="M12 12 12 21.9"/></svg>
+                <h1>AI Language Trainer</h1>
+                <h3 style="color: #475569; font-weight: 600;">Full Immersion Experience</h3>
+                <p class="sub-text">University Defense 2026</p>
+            </section>
+
+            <!-- Slide 2: Product & Uniqueness (Speaker 1) -->
+            <section>
+                <h2>1. The Concept & Uniqueness</h2>
+                <div class="grid-2">
+                    <div class="box">
+                        <h4 style="margin-bottom: 15px;">The Core Idea</h4>
+                        <p class="small-text">You don't just chat. You talk to an AI that acts as a <b>character</b> (waiter, boss, colleague) in a real-time generated environment.</p>
+                        <p class="small-text" style="margin-top: 10px;"><b class="highlight">It's an environment, not just a chatbot.</b></p>
+                    </div>
+                    <div class="box">
+                        <h4 style="margin-bottom: 15px;">Powered by NVIDIA</h4>
+                        <ul class="small-text">
+                            <li><b>Llama 3.3:</b> Smart, unscripted role-play</li>
+                            <li><b>Riva Magpie:</b> Fast, realistic voice synthesis</li>
+                            <li><b>Flux.1:</b> Dynamic background generation</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 3: Audience & Competitors (Speaker 2) -->
+            <section>
+                <h2>2. Audience & Competitors</h2>
+                <div class="grid-2">
+                    <div class="box">
+                        <h4 style="margin-bottom: 15px;">Target Audience</h4>
+                        <p class="small-text"><b>Adults and IT professionals (16–35 y.o.)</b><br>People with Pre-Intermediate+ English who know grammar but have a language barrier and need real conversation practice.</p>
+                    </div>
+                    <div class="box">
+                        <h4 style="margin-bottom: 15px;">Competitors</h4>
+                        <ul class="small-text">
+                            <li><b>Speaking Clubs:</b> Expensive & not flexible</li>
+                            <li><b>ChatGPT:</b> No voice or visual immersion</li>
+                            <li><b class="highlight">Duolingo:</b> Teaches words. We teach situations.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 4: Business & Promotion (Speaker 2) -->
+            <section>
+                <h2>3. Business & Promotion</h2>
+                <div class="grid-2">
+                    <div class="box">
+                        <h4 style="margin-bottom: 15px;">Business Model</h4>
+                        <p class="small-text"><b class="highlight">Freemium.</b><br>A limited number of daily scenarios for free. Low-cost subscription for unlimited practice.</p>
+                    </div>
+                    <div class="box">
+                        <h4 style="margin-bottom: 15px;">Promotion Strategy</h4>
+                        <ul class="small-text">
+                            <li>Short viral videos on TikTok & Reels</li>
+                            <li>Live demos at hackathons & universities</li>
+                            <li>Integration into online English courses</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 5: Tech Overview (Speaker 3) -->
+            <section>
+                <h2>4. Technical Overview</h2>
+                <div class="grid-2">
+                    <div class="box">
+                        <h4 style="margin-bottom: 15px;">Architecture</h4>
+                        <ul class="small-text">
+                            <li><b>Backend:</b> FastAPI (Python)</li>
+                            <li><b>Frontend:</b> Pure HTML, CSS, Vanilla JS</li>
+                            <li><b>AI Stack:</b> NVIDIA NIM & Riva APIs</li>
+                        </ul>
+                    </div>
+                    <div class="box">
+                        <h4 style="margin-bottom: 15px;">Performance</h4>
+                        <p class="small-text">Sessions are stored <b class="highlight">in-memory</b>. No database needed.<br><br>The code is modular, clean, and ready to scale.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 6: Demo (Speaker 3) & Closing -->
+            <section>
+                <h1 style="font-size: 3em;">Live Demo</h1>
+                <div class="box" style="display: inline-block; margin-top: 20px; text-align: left;">
+                    <ul class="small-text">
+                        <li><b>Blur Mode:</b> Practice listening</li>
+                        <li><b>Smart Hints:</b> 3 response options if stuck</li>
+                        <li><b>Instant Feedback:</b> Translation & Grammar</li>
+                    </ul>
+                </div>
+                <p class="sub-text" style="margin-top: 50px;">Thank you! We're ready for your questions.</p>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            controls: true,
+            progress: true,
+            center: true,
+            hash: true,
+            transition: 'fade',
+            backgroundTransition: 'fade'
+        });
+    </script>
+</body>
+</html>
